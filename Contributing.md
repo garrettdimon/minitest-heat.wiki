@@ -1,3 +1,6 @@
+# Contributing & Development
+Contributions are always welcome. Bug reports. Bug fixes. Pull requests. If you've got an ambitious idea that may mean significant changes, start by [creating a discussion](https://github.com/garrettdimon/minitest-heat/discussions) to work through the idea.
+
 ## Contributing
 Bug reports and pull requests are welcome on GitHub at https://github.com/garrettdimon/minitest-heat. This project is intended to be a safe, welcoming space for collaboration, and contributors are expected to adhere to the [code of conduct](https://github.com/[USERNAME]/minitest-heat/blob/master/CODE_OF_CONDUCT.md).
 

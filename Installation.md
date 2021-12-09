@@ -1,3 +1,6 @@
+# Installation & Configuration
+Thankfully, there's not much to it, but there's enough to document.
+
 ## Installation
 Add this line to your application's Gemfile:
 
