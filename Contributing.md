@@ -26,4 +26,5 @@ To release a new version:
 
 1. Update the version number in `version.rb`
 2. Update `./CHANGELOG.MD`
-3. Run `bundle exec rake release`, which will create a git tag for the version, push git commits and tags, and push the `.gem` file to [rubygems.org](https://rubygems.org).
+3. Create a new Pull Request for the branch (`gh pr create --assignee garrettdimon --base main --fill --label enhancement --web`)
+4. Run `bundle exec rake release`, which will create a git tag for the version, push git commits and tags, and push the `.gem` file to [rubygems.org](https://rubygems.org).
